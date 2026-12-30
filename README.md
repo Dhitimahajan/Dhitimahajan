@@ -1,63 +1,45 @@
-<div align="center">
+<img src="assets/banner.png" width="100%" alt="Dhiti Mahajan · Jaipur to Chennai · Code, canvas & curiosity. Hawa Mahal meets the sea." />
 
-🌸🌼🌺🌷🌸🌼🌺🌷🌸🌼🌺🌷🌸🌼🌺🌷🌸🌼🌺🌷
+<p align="center">
+  <a href="mailto:dhiti.mahajan@gmail.com"><strong>✉ Gmail</strong></a> &nbsp; ✦ &nbsp; <a href="https://www.linkedin.com/in/dhiti-mahajan-864755383/"><strong>LinkedIn ↗</strong></a>
+</p>
 
-## 💫 About Me
+## ✦ About me
 
-</div>
+I’m Dhiti Mahajan, a full-stack developer and second-year Computer Science student specialising in Data Science at SRM IST, Kattankulathur.
 
-Hello! I'm a second-year CS student at SRM University 🌷
-I have a keen interest in **AI and Machine Learning** as well as **Data Science**
+I work across frontend and backend development, from designing responsive interfaces to building APIs and working with databases. As an artist, I pay close attention to how spacing, colour and typography guide the eye. I bring that same attention to detail to the software I build.
 
-- 🔭 I'm currently working on: Python projects to develop my skills
-- 🌱 I'm currently learning: Data Structures & Algorithms, Git and open source
-- 💬 Ask me about: Python, C++, HTML/CSS, or beginner coding concepts
-- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/dhiti-mahajan-864755383/)
+## ✦ Skills
 
-<div align="center">
+**Languages** &nbsp; C · C++ · Python · Java · JavaScript · TypeScript  
+**Web development** &nbsp; HTML · CSS · React · Next.js · Tailwind CSS  
+**Backend & data** &nbsp; FastAPI · NestJS · WebSockets · PostgreSQL · Supabase · Pandas · NumPy  
+**Tools** &nbsp; Git · GitHub · VS Code · Jupyter
 
-🌺🌸🌼🌷🌺🌸🌼🌷🌺🌸🌼🌷🌺🌸🌼🌷🌺🌸🌼🌷
+<details open>
+<summary><strong>✦ Selected projects</strong></summary>
 
-## 💻 Tech Stack
-
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C8CBF?style=for-the-badge)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Adobe](https://img.shields.io/badge/Adobe-FF0000?style=for-the-badge&logo=adobe&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-
-🌼🌷🌺🌸🌼🌷🌺🌸🌼🌷🌺🌸🌼🌷🌺🌸🌼🌷🌺🌸
-
-## 📊 GitHub Stats
-
-<img src="https://github-readme-stats.vercel.app/api?username=Dhitimahajan&show_icons=true&theme=dark&hide_border=false" alt="GitHub Stats" />
-<br/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Dhitimahajan&theme=dark" alt="Streak" />
-<br/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dhitimahajan&layout=compact&theme=dark" alt="Top Languages" />
-
-🌷🌺🌸🌼🌷🌺🌸🌼🌷🌺🌸🌼🌷🌺🌸🌼🌷🌺🌸🌼
-
-## ✍️ Random Dev Quote
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Dev Quote" />
-
-🌸🌼🌺🌷🌸🌼🌺🌷🌸🌼🌺🌷🌸🌼🌺🌷🌸🌼🌺🌷
-
-</div>
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/Dhitimahajan/Explain-my-Codebase"><img width="174" src="assets/codebase.png" alt="Explain My Codebase" /></a>
+<p>An interactive map helps developers explore unfamiliar repositories and trace connections between files.</p>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/Dhitimahajan/Hidden-Word-Duel-"><img width="174" src="assets/duel.png" alt="Hidden Word Duel" /></a>
+<p>Two players race to guess a word as letters appear in real time. The first to score three points wins.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/Dhitimahajan/vigilance-sSIH"><img width="174" src="assets/vigilance.png" alt="Vigilance" /></a>
+<p>Our Smart India Hackathon team used cameras on moving vehicles to detect road hazards and map their locations.</p>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/Dhitimahajan/ripple-company-brain"><img width="174" src="assets/ripple.png" alt="Ripple" /></a>
+<p>When a policy changes, Ripple identifies affected documents and suggests edits for a reviewer to approve.</p>
+</td>
+</tr>
+</table>
+</details>
